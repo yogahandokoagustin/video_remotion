@@ -1,0 +1,583 @@
+[
+ {
+  "text": "kenapa",
+  "startMs": 210,
+  "endMs": 650,
+  "timestampMs": 445,
+  "confidence": null
+ },
+ {
+  "text": " wajah",
+  "startMs": 680,
+  "endMs": 963,
+  "timestampMs": 836,
+  "confidence": null
+ },
+ {
+  "text": " kita",
+  "startMs": 993,
+  "endMs": 1276,
+  "timestampMs": 1149,
+  "confidence": null
+ },
+ {
+  "text": " kelihatan",
+  "startMs": 1306,
+  "endMs": 1902,
+  "timestampMs": 1619,
+  "confidence": null
+ },
+ {
+  "text": " cakep",
+  "startMs": 1932,
+  "endMs": 2215,
+  "timestampMs": 2088,
+  "confidence": null
+ },
+ {
+  "text": " banget",
+  "startMs": 2245,
+  "endMs": 2528,
+  "timestampMs": 2401,
+  "confidence": null
+ },
+ {
+  "text": " di",
+  "startMs": 2558,
+  "endMs": 2684,
+  "timestampMs": 2636,
+  "confidence": null
+ },
+ {
+  "text": " cermin",
+  "startMs": 2714,
+  "endMs": 2997,
+  "timestampMs": 2871,
+  "confidence": null
+ },
+ {
+  "text": " kamar",
+  "startMs": 3027,
+  "endMs": 3310,
+  "timestampMs": 3184,
+  "confidence": null
+ },
+ {
+  "text": " tapi",
+  "startMs": 3340,
+  "endMs": 3623,
+  "timestampMs": 3497,
+  "confidence": null
+ },
+ {
+  "text": " pas",
+  "startMs": 3653,
+  "endMs": 3780,
+  "timestampMs": 3732,
+  "confidence": null
+ },
+ {
+  "text": " buka",
+  "startMs": 4070,
+  "endMs": 4378,
+  "timestampMs": 4239,
+  "confidence": null
+ },
+ {
+  "text": " kamera",
+  "startMs": 4408,
+  "endMs": 4884,
+  "timestampMs": 4661,
+  "confidence": null
+ },
+ {
+  "text": " depan",
+  "startMs": 4914,
+  "endMs": 5222,
+  "timestampMs": 5083,
+  "confidence": null
+ },
+ {
+  "text": " hp",
+  "startMs": 5252,
+  "endMs": 5560,
+  "timestampMs": 5421,
+  "confidence": null
+ },
+ {
+  "text": " langsung",
+  "startMs": 6060,
+  "endMs": 6307,
+  "timestampMs": 6199,
+  "confidence": null
+ },
+ {
+  "text": " kelihatan",
+  "startMs": 6337,
+  "endMs": 6862,
+  "timestampMs": 6615,
+  "confidence": null
+ },
+ {
+  "text": " aneh?",
+  "startMs": 6892,
+  "endMs": 7140,
+  "timestampMs": 7031,
+  "confidence": null
+ },
+ {
+  "text": " padahal",
+  "startMs": 7760,
+  "endMs": 8229,
+  "timestampMs": 8009,
+  "confidence": null
+ },
+ {
+  "text": " udah",
+  "startMs": 8259,
+  "endMs": 8561,
+  "timestampMs": 8425,
+  "confidence": null
+ },
+ {
+  "text": " dandan",
+  "startMs": 8591,
+  "endMs": 8894,
+  "timestampMs": 8758,
+  "confidence": null
+ },
+ {
+  "text": " maksimal",
+  "startMs": 8924,
+  "endMs": 9393,
+  "timestampMs": 9174,
+  "confidence": null
+ },
+ {
+  "text": " di",
+  "startMs": 9423,
+  "endMs": 9559,
+  "timestampMs": 9506,
+  "confidence": null
+ },
+ {
+  "text": " depan",
+  "startMs": 9589,
+  "endMs": 9892,
+  "timestampMs": 9756,
+  "confidence": null
+ },
+ {
+  "text": " kaca",
+  "startMs": 9922,
+  "endMs": 10224,
+  "timestampMs": 10088,
+  "confidence": null
+ },
+ {
+  "text": " tapi",
+  "startMs": 10254,
+  "endMs": 10557,
+  "timestampMs": 10421,
+  "confidence": null
+ },
+ {
+  "text": " begitu",
+  "startMs": 10587,
+  "endMs": 11056,
+  "timestampMs": 10836,
+  "confidence": null
+ },
+ {
+  "text": " buka",
+  "startMs": 11086,
+  "endMs": 11389,
+  "timestampMs": 11252,
+  "confidence": null
+ },
+ {
+  "text": " kamera",
+  "startMs": 11419,
+  "endMs": 11887,
+  "timestampMs": 11668,
+  "confidence": null
+ },
+ {
+  "text": " selfie",
+  "startMs": 11917,
+  "endMs": 12220,
+  "timestampMs": 12084,
+  "confidence": null
+ },
+ {
+  "text": " rasanya",
+  "startMs": 12550,
+  "endMs": 12962,
+  "timestampMs": 12771,
+  "confidence": null
+ },
+ {
+  "text": " pengen",
+  "startMs": 12992,
+  "endMs": 13256,
+  "timestampMs": 13139,
+  "confidence": null
+ },
+ {
+  "text": " langsung",
+  "startMs": 13286,
+  "endMs": 13551,
+  "timestampMs": 13434,
+  "confidence": null
+ },
+ {
+  "text": " nutup",
+  "startMs": 13581,
+  "endMs": 13845,
+  "timestampMs": 13728,
+  "confidence": null
+ },
+ {
+  "text": " layar!",
+  "startMs": 13875,
+  "endMs": 14140,
+  "timestampMs": 14023,
+  "confidence": null
+ },
+ {
+  "text": " tenang",
+  "startMs": 14820,
+  "endMs": 15161,
+  "timestampMs": 15005,
+  "confidence": null
+ },
+ {
+  "text": " bukan",
+  "startMs": 15191,
+  "endMs": 15531,
+  "timestampMs": 15376,
+  "confidence": null
+ },
+ {
+  "text": " kameranya",
+  "startMs": 15561,
+  "endMs": 16273,
+  "timestampMs": 15932,
+  "confidence": null
+ },
+ {
+  "text": " yang",
+  "startMs": 16303,
+  "endMs": 16458,
+  "timestampMs": 16395,
+  "confidence": null
+ },
+ {
+  "text": " rusak",
+  "startMs": 16488,
+  "endMs": 16828,
+  "timestampMs": 16673,
+  "confidence": null
+ },
+ {
+  "text": " tapi",
+  "startMs": 16858,
+  "endMs": 17199,
+  "timestampMs": 17044,
+  "confidence": null
+ },
+ {
+  "text": " otak",
+  "startMs": 17229,
+  "endMs": 17570,
+  "timestampMs": 17414,
+  "confidence": null
+ },
+ {
+  "text": " kita",
+  "startMs": 17600,
+  "endMs": 17940,
+  "timestampMs": 17785,
+  "confidence": null
+ },
+ {
+  "text": " memang",
+  "startMs": 17970,
+  "endMs": 18311,
+  "timestampMs": 18156,
+  "confidence": null
+ },
+ {
+  "text": " kena",
+  "startMs": 18341,
+  "endMs": 18682,
+  "timestampMs": 18526,
+  "confidence": null
+ },
+ {
+  "text": " jebakan",
+  "startMs": 18712,
+  "endMs": 19238,
+  "timestampMs": 18990,
+  "confidence": null
+ },
+ {
+  "text": " efek",
+  "startMs": 19268,
+  "endMs": 19608,
+  "timestampMs": 19453,
+  "confidence": null
+ },
+ {
+  "text": " cermin",
+  "startMs": 19638,
+  "endMs": 19979,
+  "timestampMs": 19823,
+  "confidence": null
+ },
+ {
+  "text": " setiap",
+  "startMs": 20009,
+  "endMs": 20349,
+  "timestampMs": 20194,
+  "confidence": null
+ },
+ {
+  "text": " hari!",
+  "startMs": 20379,
+  "endMs": 20720,
+  "timestampMs": 20565,
+  "confidence": null
+ },
+ {
+  "text": " cermin",
+  "startMs": 21340,
+  "endMs": 21614,
+  "timestampMs": 21492,
+  "confidence": null
+ },
+ {
+  "text": " memantulkan",
+  "startMs": 21644,
+  "endMs": 22223,
+  "timestampMs": 21949,
+  "confidence": null
+ },
+ {
+  "text": " wajah",
+  "startMs": 22253,
+  "endMs": 22527,
+  "timestampMs": 22405,
+  "confidence": null
+ },
+ {
+  "text": " secara",
+  "startMs": 22557,
+  "endMs": 22984,
+  "timestampMs": 22785,
+  "confidence": null
+ },
+ {
+  "text": " terbalik",
+  "startMs": 23014,
+  "endMs": 23440,
+  "timestampMs": 23242,
+  "confidence": null
+ },
+ {
+  "text": " sedangkan",
+  "startMs": 23800,
+  "endMs": 24240,
+  "timestampMs": 24035,
+  "confidence": null
+ },
+ {
+  "text": " kamera",
+  "startMs": 24270,
+  "endMs": 24711,
+  "timestampMs": 24506,
+  "confidence": null
+ },
+ {
+  "text": " menampilkan",
+  "startMs": 24741,
+  "endMs": 25338,
+  "timestampMs": 25054,
+  "confidence": null
+ },
+ {
+  "text": " posisi",
+  "startMs": 25368,
+  "endMs": 25808,
+  "timestampMs": 25603,
+  "confidence": null
+ },
+ {
+  "text": " wajah",
+  "startMs": 25838,
+  "endMs": 26122,
+  "timestampMs": 25995,
+  "confidence": null
+ },
+ {
+  "text": " asli",
+  "startMs": 26152,
+  "endMs": 26435,
+  "timestampMs": 26309,
+  "confidence": null
+ },
+ {
+  "text": " yang",
+  "startMs": 26465,
+  "endMs": 26592,
+  "timestampMs": 26544,
+  "confidence": null
+ },
+ {
+  "text": " biasa",
+  "startMs": 26622,
+  "endMs": 26906,
+  "timestampMs": 26779,
+  "confidence": null
+ },
+ {
+  "text": " dilihat",
+  "startMs": 26936,
+  "endMs": 27376,
+  "timestampMs": 27171,
+  "confidence": null
+ },
+ {
+  "text": " teman-temanmu.",
+  "startMs": 27406,
+  "endMs": 28160,
+  "timestampMs": 27798,
+  "confidence": null
+ },
+ {
+  "text": " jadi",
+  "startMs": 28800,
+  "endMs": 29048,
+  "timestampMs": 28939,
+  "confidence": null
+ },
+ {
+  "text": " aslinya",
+  "startMs": 29078,
+  "endMs": 29464,
+  "timestampMs": 29286,
+  "confidence": null
+ },
+ {
+  "text": " kamu",
+  "startMs": 29494,
+  "endMs": 29742,
+  "timestampMs": 29633,
+  "confidence": null
+ },
+ {
+  "text": " tetap",
+  "startMs": 29772,
+  "endMs": 30019,
+  "timestampMs": 29910,
+  "confidence": null
+ },
+ {
+  "text": " cakep",
+  "startMs": 30049,
+  "endMs": 30297,
+  "timestampMs": 30188,
+  "confidence": null
+ },
+ {
+  "text": " kok",
+  "startMs": 30327,
+  "endMs": 30436,
+  "timestampMs": 30396,
+  "confidence": null
+ },
+ {
+  "text": " cuma",
+  "startMs": 30466,
+  "endMs": 30713,
+  "timestampMs": 30604,
+  "confidence": null
+ },
+ {
+  "text": " otakmu",
+  "startMs": 30743,
+  "endMs": 31130,
+  "timestampMs": 30951,
+  "confidence": null
+ },
+ {
+  "text": " aja",
+  "startMs": 31160,
+  "endMs": 31407,
+  "timestampMs": 31298,
+  "confidence": null
+ },
+ {
+  "text": " yang",
+  "startMs": 31437,
+  "endMs": 31546,
+  "timestampMs": 31507,
+  "confidence": null
+ },
+ {
+  "text": " belum",
+  "startMs": 31576,
+  "endMs": 31824,
+  "timestampMs": 31715,
+  "confidence": null
+ },
+ {
+  "text": " terbiasa!",
+  "startMs": 31854,
+  "endMs": 32240,
+  "timestampMs": 32062,
+  "confidence": null
+ },
+ {
+  "text": " setuju",
+  "startMs": 32790,
+  "endMs": 33140,
+  "timestampMs": 32980,
+  "confidence": null
+ },
+ {
+  "text": " nggak",
+  "startMs": 33170,
+  "endMs": 33267,
+  "timestampMs": 33233,
+  "confidence": null
+ },
+ {
+  "text": " sama",
+  "startMs": 33297,
+  "endMs": 33520,
+  "timestampMs": 33423,
+  "confidence": null
+ },
+ {
+  "text": " teori",
+  "startMs": 33550,
+  "endMs": 33773,
+  "timestampMs": 33677,
+  "confidence": null
+ },
+ {
+  "text": " boneng",
+  "startMs": 33803,
+  "endMs": 34027,
+  "timestampMs": 33930,
+  "confidence": null
+ },
+ {
+  "text": " ini?",
+  "startMs": 34057,
+  "endMs": 34280,
+  "timestampMs": 34183,
+  "confidence": null
+ }
+]

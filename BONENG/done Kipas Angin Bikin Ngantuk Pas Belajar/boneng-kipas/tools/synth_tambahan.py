@@ -1,0 +1,65 @@
+import numpy as np
+src=open('synth.py').read().split('# ── efek ──')[0].replace("'sfx/","'sfx/")
+exec(src)
+def saw(f,d): t=T(d); return 2*((f*t)%1)-1
+def sq(f,d): return np.sign(np.sin(2*np.pi*f*T(d)))
+def rep(x,times,n,gain=None):
+    y=np.zeros(n)
+    for i,tt in enumerate(times): y=y+at(x*(1 if gain is None else gain[i]),tt,n)
+    return y
+# thunder: retakan + gemuruh
+d=4.0; t=T(d); save('thunder', mix(hp(noise(0.25),800)*ad(0.25,0.001,12)*0.8, lp(noise(d),180)*ad(d,0.02,1.4)*(0.7+0.3*np.sin(2*np.pi*5*t)), sweep(70,30,d)*ad(d,0.05,2.0)*0.6))
+d=8.0; t=T(d); save('sea_storm', mix(lp(noise(d),900)*(0.55+0.45*np.sin(2*np.pi*t/3.4)), 0.35*bp(noise(d),500,2200)*(0.5+0.5*np.sin(2*np.pi*t/5.0+1))) * np.minimum(1,np.minimum(t*0.8,(d-t)*0.8)),0.7)
+d=5.0; t=T(d); vib=1+0.006*np.sin(2*np.pi*5.2*t)
+def cello(f,d):
+    t=T(d); v=np.sin(2*np.pi*np.cumsum(f*(1+0.006*np.sin(2*np.pi*5.2*t)))/sr)
+    w=v+0.5*np.sin(4*np.pi*np.cumsum(f*(1+0.006*np.sin(2*np.pi*5.2*t)))/sr)+0.25*np.sin(6*np.pi*np.cumsum(f*(1+0.006*np.sin(2*np.pi*5.2*t)))/sr)
+    return lp(w,1400)*np.minimum(1,t/0.6)*np.minimum(1,(d-t)/1.0)
+save('cello', mix(cello(110,5.0), at(cello(98,3.4),1.6,int(sr*5.0))*0.9, at(cello(82.4,3.0),3.2,int(sr*6.2))*0.8),0.7)
+save('ping', mix(sine(1760,0.5)*ad(0.5,0.002,7), 0.5*sine(2640,0.4)*ad(0.4,0.002,9), at(sine(2093,0.4)*ad(0.4,0.002,8)*0.6,0.11,int(sr*0.5))),0.8)
+d=1.3; t=T(d); save('unroll', bp(noise(d),1800,7000)*(0.4+0.6*np.abs(np.sin(2*np.pi*9*t)))*np.minimum(1,np.minimum(t*8,(d-t)*6)),0.5)
+d=6.0; t=T(d); save('seismic', mix(lp(noise(d),90,4)*(0.6+0.4*np.sin(2*np.pi*2.2*t)), sine(42,d)*0.7*(0.6+0.4*np.sin(2*np.pi*1.1*t))) * np.minimum(1,np.minimum(t,(d-t))),0.9)
+d=2.0; t=T(d); f=1700-700*t/d; g=np.tanh(3*(saw(1,d)*0+np.sin(2*np.pi*np.cumsum(f)/sr)+0.6*np.sin(4*np.pi*np.cumsum(f*1.01)/sr))); save('grind', (g*(0.6+0.4*np.sign(np.sin(2*np.pi*38*t)))+0.4*hp(noise(d),2500)*0.5)*np.minimum(1,np.minimum(t*30,(d-t)*3)),0.7)
+y=np.zeros(int(sr*2.2)); 
+for i,tt in enumerate((0.0,0.55,1.0,1.7)): y=y+at(bell(520+i*70,0.7,7,(1,1.47,2.09,3.3)),tt,len(y))*(0.9-0.15*i)
+save('clank', y,0.8)
+d=1.6; save('dynamite', mix(lp(noise(d),420)*ad(d,0.004,3.2), sweep(65,28,d)*ad(d,0.004,2.4)),0.9)
+d=3.0; t=T(d); save('drill', (0.6+0.4*sq(34,d))*mix(lp(noise(d),3000)*0.6, sq(95,d)*0.25, hp(noise(d),1800)*0.2)*np.minimum(1,np.minimum(t*10,(d-t)*8)),0.55)
+y=np.zeros(int(sr*4.0)); cl=hp(noise(0.03),1200)*ad(0.03,0.0005,12)
+for i in range(13): y=y+at(cl,i*0.3,len(y))+at(cl*0.6,i*0.3+0.12,len(y))
+save('cart_rails', lp(y,2500),0.6)
+d=1.2; t=T(d); save('squish', lp(noise(d),700)*(0.5+0.5*np.sin(2*np.pi*3*t))**1.5*(0.6+0.4*np.sin(2*np.pi*14*t))*np.minimum(1,(d-t)*4),0.7)
+y=np.zeros(int(sr*3.0))
+for tt in (0.1,0.7,1.05,1.9,2.4): y=y+at(mix(sweep(1300,520,0.09)*ad(0.09,0.001,9),0.3*bell(900,0.2,12)),tt,len(y))
+save('drip', y,0.7)
+d=5.0; t=T(d); save('bass_drone', mix(sine(55,d),0.6*sine(82.5,d)*(0.7+0.3*np.sin(2*np.pi*0.4*t)))*np.minimum(1,np.minimum(t,(d-t))),0.8)
+d=0.9; t=T(d); save('slurry', mix(hp(lp(noise(d),5000),600)*np.sin(np.pi*t/d)**1.2*(0.3+0.7*t/d), 0.3*sweep(200,900,d)*np.sin(np.pi*t/d)),0.8)
+d=1.6; t=T(d); n=(rng.random(len(t))>0.985)*rng.standard_normal(len(t)); save('sizzle', hp(lp(noise(d)*0.25+n*4,9000),2500)*np.exp(-1.2*t/d),0.5)
+d=6.0; t=T(d); save('torrent', mix(lp(noise(d),4500)*0.8, hp(noise(d),200)*0.2)*(0.8+0.2*np.sin(2*np.pi*0.7*t))*np.minimum(1,np.minimum(t*2,(d-t)*2)),0.7)
+d=0.7; save('splash', bp(noise(d),700,5500)*ad(d,0.004,6),0.7)
+d=2.0; save('blast', mix(sweep(95,24,d)*ad(d,0.002,2.6), lp(noise(d),1500)*ad(d,0.001,5)*0.9, hp(noise(0.3),1500)*ad(0.3,0.001,9)*0.5),0.95)
+d=3.0; t=T(d); f1=bp(noise(d),500,900)*0.7+bp(noise(d),1100,1900)*0.5+bp(noise(d),2300,3200)*0.2
+save('cheer', f1*(0.6+0.4*np.sin(2*np.pi*3.1*t)+0.2*np.sin(2*np.pi*7*t))*np.minimum(1,np.minimum(t*3,(d-t)*2)),0.7)
+d=3.4; t=T(d); n=(rng.random(len(t))>0.93)*rng.standard_normal(len(t)); save('applause', hp(lp(n*3+noise(d)*0.05,7000),900)*np.minimum(1,np.minimum(t*3,(d-t)*1.5)),0.7)
+d=4.2; t=T(d); ch=sum(lp(saw(f,d),2400)*(1+0.2*np.sin(2*np.pi*5*t)) for f in (130.8,196,261.6,329.6,392,523.2)); save('swell', ch*(t/d)**1.3*np.minimum(1,(d-t)*1.5),0.8)
+d=2.2; t=T(d); h=lp(saw(370,d)+saw(466,d)+0.6*saw(740,d)+0.4*saw(932,d),3000); save('horn', h*np.minimum(1,t*12)*np.minimum(1,(d-t)*3),0.8)
+d=3.0; y=np.zeros(int(sr*d))
+for i,f in enumerate((261.6,329.6,392,523.2,392,523.2)): y=y+at(lp(saw(f,0.5)+saw(f*1.005,0.5),3200)*np.minimum(1,T(0.5)*40)*np.minimum(1,(0.5-T(0.5))*5),i*0.28+(0.2 if i>3 else 0),len(y))
+save('fanfare', y*np.minimum(1,(d-T(d))*1.2),0.8)
+d=6.0; t=T(d); save('pump_hum', mix(sine(60,d),0.6*sine(120,d),0.25*sine(180,d),lp(noise(d),350)*0.5)*(0.85+0.15*np.sin(2*np.pi*0.5*t))*np.minimum(1,np.minimum(t,(d-t))),0.8)
+d=2.4; t=T(d); e=np.sin(np.pi*t/d)**2; save('bullet', mix(lp(noise(d),4500)*e*(0.3+0.7*np.sin(np.pi*t/d)), 0.4*bp(noise(d),300,1500)*e),0.8)
+d=6.0; t=T(d); y=lp(noise(d),220)*0.8; 
+for i in range(int(d/0.55)): y=y+at(lp(hp(noise(0.05),80),400)*ad(0.05,0.002,9)*0.9,i*0.55,len(y))
+save('cabin', y*np.minimum(1,np.minimum(t,(d-t))),0.6)
+y=np.zeros(int(sr*3.0)); hb=sine(55,0.18)*ad(0.18,0.003,12)
+for i in range(3): y=y+at(hb,i*0.95,len(y))+at(hb*0.7,i*0.95+0.28,len(y))
+save('heartbeat', y,0.9)
+d=0.22; t=T(d); save('bubble_pop', np.sin(2*np.pi*np.cumsum(420+1400*t/d)/sr)*ad(d,0.002,10),0.8)
+save('click', mix(hp(noise(0.012),2500)*ad(0.012,0.0003,10), at(hp(noise(0.016),1800)*ad(0.016,0.0003,9)*0.7,0.07,int(sr*0.15))),0.7)
+d=9.0; y=np.zeros(int(sr*d))
+def pluck(f,dd=1.6): return (sine(f,dd)+0.4*sine(2*f,dd)*ad(dd,0.001,5)+0.2*sine(3*f,dd)*ad(dd,0.001,7))*ad(dd,0.003,3.2)
+chords=[(261.6,329.6,392,523.2),(196,246.9,392,493.9),(220,261.6,329.6,440),(174.6,220,261.6,349.2)]
+for ci,ch in enumerate(chords*2):
+    for k,f in enumerate(ch): y=y+at(pluck(f),ci*1.1+k*0.09,len(y))*0.6
+save('outro_music', y*np.minimum(1,np.maximum(0,(d-T(d))/2.5)),0.7)
+print(len(os.listdir('sfx')))

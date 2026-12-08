@@ -1,0 +1,30 @@
+GIMP Palette
+Name: ANS02_Seamless_ChibiVoxel_v6
+Columns: 4
+#
+226 168 120	skin
+230 126 130	blush
+ 64  44  34	hair
+ 84  60  46	hair_hi
+148  94  48	suit
+244 242 236	shirt
+248 200  44	tie
+252 218  72	badge
+ 52  66  98	pants
+244 246 246	shoe_white
+ 46 172  94	shoe_sole
+ 32  34  42	glasses_fr
+212 242 255	glasses_ln
+246 248 250	eye_white
+ 24  26  32	eye_pupil
+112  38  40	mouth_in
+178 114  58	wood
+128  78  38	wood_dark
+148 160 176	metal
+244 246 250	ball_white
+176 186 202	ball_dimp
+248 214  78	ball_gold
+ 44 108 196	craft_cap1
+212  64  58	craft_cap2
+126 136 130	craft_vest
+232 108  46	boat_hull

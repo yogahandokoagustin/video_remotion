@@ -1,0 +1,22 @@
+{
+  "name": "ans02-336-cekungan-bola-golf-voxel-v6",
+  "version": "6.0.0",
+  "description": "Video Remotion 3D Chibi-Voxel ANS-02 (v6): @remotion/captions (createTikTokStyleCaptions) + Auto-Sync Audio Script + Seamless Bodi + Montserrat Black 900 + Pop-Out Bubbles",
+  "scripts": {
+    "sync:captions": "python3 scripts/sync_captions_from_audio.py",
+    "start": "remotion studio",
+    "build": "remotion render src/index.ts Ans02GolfChibiVoxelV6 out/ans02-336-cekungan-bola-golf-v6.mp4"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.220",
+    "@remotion/cli": "4.0.220",
+    "@remotion/media-utils": "4.0.220",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.220"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "typescript": "^5.5.4"
+  }
+}

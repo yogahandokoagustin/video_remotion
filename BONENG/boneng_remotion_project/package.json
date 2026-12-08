@@ -1,0 +1,23 @@
+{
+  "name": "boneng-shorts-remotion",
+  "version": "1.0.0",
+  "description": "Remotion 9:16 Shorts Video Builder with Expressive 7-Layer Boneng Rig",
+  "scripts": {
+    "dev": "remotion studio",
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts BonengIntro out/boneng-intro.mp4",
+    "build": "remotion render src/index.ts BonengIntro out/boneng-intro.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.230",
+    "@remotion/media-utils": "^4.0.230",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.230"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

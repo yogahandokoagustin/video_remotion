@@ -1,0 +1,297 @@
+import React from 'react';
+import {H, HORIZON, X0, XW} from './utils';
+
+const hash = (a: number, b: number) => {
+  const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453;
+  return s - Math.floor(s);
+};
+
+export const FloorGrid: React.FC<{base: string; lines: string}> = ({base, lines}) => {
+  const bottom = H + 600;
+  const els: React.ReactNode[] = [];
+  for (let i = -25; i <= 25; i++) els.push(<line key={`r${i}`} x1={540 + i * 28} y1={HORIZON} x2={540 + i * 340} y2={bottom} stroke={lines} strokeWidth={3} opacity={0.5} />);
+  for (let k = 0; k < 12; k++) {
+    const t = (k + 0.5) / 12;
+    const y = HORIZON + (bottom - HORIZON) * t * t;
+    els.push(<line key={`b${k}`} x1={X0} x2={X0 + XW} y1={y} y2={y} stroke={lines} strokeWidth={2 + t * 5} opacity={0.45} />);
+  }
+  return (
+    <g>
+      <rect x={X0} y={HORIZON} width={XW} height={bottom - HORIZON} fill={base} />
+      {els}
+    </g>
+  );
+};
+
+export const Rain: React.FC<{frame: number; amount: number; color?: string}> = ({frame, amount, color = 'rgba(200,225,255,0.65)'}) => {
+  const n = Math.floor(90 * amount);
+  const els: React.ReactNode[] = [];
+  for (let i = 0; i < n; i++) {
+    const x = ((i * 97) % 1500) - 200;
+    const y = ((i * 211 + frame * 34) % 2200) - 200;
+    els.push(<line key={i} x1={x} y1={y} x2={x - 26} y2={y + 44} stroke={color} strokeWidth={3} strokeLinecap="round" />);
+  }
+  return <g>{els}</g>;
+};
+
+export const WindStreaks: React.FC<{frame: number; amount: number; y0?: number; y1?: number}> = ({frame, amount, y0 = 100, y1 = 1500}) => {
+  const n = Math.floor(26 * amount);
+  const els: React.ReactNode[] = [];
+  for (let i = 0; i < n; i++) {
+    const y = y0 + ((i * 137) % (y1 - y0));
+    const x = 1500 - (((i * 311 + frame * (22 + (i % 5) * 6)) % 2000) + 0);
+    els.push(<line key={i} x1={x} y1={y} x2={x + 140 + (i % 4) * 40} y2={y} stroke="rgba(255,255,255,0.5)" strokeWidth={4} strokeLinecap="round" />);
+  }
+  return <g>{els}</g>;
+};
+
+export const StormSky: React.FC<{frame: number; cx?: number; cy?: number; flash?: number}> = ({frame, cx = 540, cy = 300, flash = 0}) => (
+  <g>
+    <defs>
+      <linearGradient id="stormG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#141a26" />
+        <stop offset="1" stopColor="#4d5c72" />
+      </linearGradient>
+    </defs>
+    <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="url(#stormG)" />
+    {Array.from({length: 14}).map((_, i) => {
+      const ang = (i * 27 + frame * 0.6) * (Math.PI / 180);
+      const r = 140 + (i % 4) * 120;
+      return <ellipse key={i} cx={cx + Math.cos(ang) * r} cy={cy + Math.sin(ang) * r * 0.45} rx={250} ry={66} fill="#222a38" opacity={0.78} transform={`rotate(${i * 8 + frame * 0.2} ${cx + Math.cos(ang) * r} ${cy + Math.sin(ang) * r * 0.45})`} />;
+    })}
+    {flash > 0 && <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="#ffffff" opacity={flash * 0.6} />}
+  </g>
+);
+
+/** Ruang peredam / dek observasi: kaca panorama, balok baja, lantai mengilap */
+export const Interior: React.FC<{frame: number; storm?: boolean; flash?: number}> = ({frame, storm = false, flash = 0}) => {
+  const sky: React.ReactNode[] = [];
+  if (!storm) {
+    for (let i = 0; i < 26; i++) {
+      const w = 70 + hash(i, 1) * 90;
+      const h = 120 + hash(i, 2) * 320;
+      const x = -300 + i * 70;
+      sky.push(<rect key={`s${i}`} x={x} y={1000 - h} width={w} height={h} fill="#10213f" />);
+      for (let k = 0; k < 8; k++) sky.push(<rect key={`w${i}_${k}`} x={x + 8 + (k % 3) * 18} y={1000 - h + 14 + Math.floor(k / 3) * 34} width={8} height={12} fill={hash(i, k) > 0.4 ? '#ffd98a' : '#233a66'} />);
+    }
+  }
+  return (
+    <g>
+      <defs>
+        <linearGradient id="intWall" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#141b28" />
+          <stop offset="1" stopColor="#2a3a52" />
+        </linearGradient>
+        <linearGradient id="nightG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#0b1733" />
+          <stop offset="1" stopColor="#2c4a80" />
+        </linearGradient>
+        <linearGradient id="stormW" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#3c4655" />
+          <stop offset="1" stopColor="#8b98a8" />
+        </linearGradient>
+        <clipPath id="winClip">
+          <rect x={-300} y={240} width={1700} height={760} />
+        </clipPath>
+      </defs>
+      <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="url(#intWall)" />
+      <g clipPath="url(#winClip)">
+        <rect x={-300} y={240} width={1700} height={760} fill={storm ? 'url(#stormW)' : 'url(#nightG)'} />
+        {sky}
+        {storm &&
+          Array.from({length: 10}).map((_, i) => (
+            <ellipse key={i} cx={((i * 260 - frame * 3) % 1900) - 300} cy={380 + (i % 3) * 120} rx={240} ry={60} fill="#2c3542" opacity={0.7} />
+          ))}
+        {storm && <Rain frame={frame} amount={1} color="rgba(220,235,255,0.55)" />}
+        {flash > 0 && <rect x={-300} y={240} width={1700} height={760} fill="#ffffff" opacity={flash * 0.7} />}
+      </g>
+      {Array.from({length: 11}).map((_, i) => (
+        <rect key={i} x={-300 + i * 170 - 6} y={240} width={12} height={760} fill="#0d131d" />
+      ))}
+      <rect x={-300} y={236} width={1700} height={10} fill="#0d131d" />
+      <rect x={-300} y={620} width={1700} height={8} fill="#0d131d" opacity={0.7} />
+      <rect x={-300} y={996} width={1700} height={14} fill="#0d131d" />
+      <rect x={X0} y={-900} width={XW} height={1000} fill="#10151f" />
+      {[-200, 300, 800, 1300].map((x) => (
+        <rect key={x} x={x} y={-900} width={40} height={1100} fill="#1b2433" />
+      ))}
+      <polygon points="560,-200 840,-200 1080,1300 320,1300" fill="rgba(255,240,200,0.06)" />
+      <FloorGrid base="#232c3b" lines="#3a4860" />
+      <rect x={X0} y={HORIZON - 6} width={XW} height={12} fill="#0d131d" opacity={0.6} />
+    </g>
+  );
+};
+
+/** Lantai konstruksi lantai 88: rangka baja terbuka, langit malam */
+export const Site: React.FC<{frame: number}> = ({frame}) => (
+  <g>
+    <defs>
+      <linearGradient id="siteSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#0c1424" />
+        <stop offset="1" stopColor="#25406a" />
+      </linearGradient>
+    </defs>
+    <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="url(#siteSky)" />
+    {Array.from({length: 40}).map((_, i) => (
+      <rect key={i} x={-400 + i * 70} y={HORIZON - 40 - hash(i, 7) * 280} width={50 + hash(i, 8) * 30} height={400} fill="#0f1c33" />
+    ))}
+    {Array.from({length: 9}).map((_, i) => (
+      <g key={i}>
+        <rect x={-300 + i * 300} y={-900} width={34} height={HORIZON + 904} fill="#59606b" />
+        <rect x={-300 + i * 300} y={-900} width={8} height={HORIZON + 904} fill="#7d8591" />
+      </g>
+    ))}
+    <rect x={X0} y={180} width={XW} height={30} fill="#59606b" />
+    <rect x={X0} y={640} width={XW} height={22} fill="#59606b" />
+    {[120, 520, 920].map((x) => (
+      <g key={x}>
+        <line x1={x} y1={210} x2={x} y2={290} stroke="#222" strokeWidth={4} />
+        <circle cx={x} cy={300} r={80} fill="rgba(255,235,170,0.22)" />
+        <circle cx={x} cy={296} r={14} fill="#fff4c0" />
+      </g>
+    ))}
+    <FloorGrid base="#6b7078" lines="#8a9099" />
+    <rect x={X0} y={HORIZON - 6} width={XW} height={12} fill="#3e434a" opacity={0.6} />
+    {Array.from({length: 24}).map((_, i) => (
+      <polygon key={i} points={`${-300 + i * 120},1560 ${-260 + i * 120},1560 ${-240 + i * 120},1590 ${-280 + i * 120},1590`} fill={i % 2 ? '#ffd23f' : '#222'} />
+    ))}
+  </g>
+);
+
+const Hills: React.FC<{c1: string; c2: string; base: number; amp: number; seed: number}> = ({c1, c2, base, amp, seed}) => {
+  const pts: number[][] = [];
+  for (let x = X0; x <= X0 + XW; x += 160) pts.push([x, base - 30 - hash(x / 160, seed) * amp]);
+  const tris: React.ReactNode[] = [];
+  for (let i = 0; i < pts.length - 1; i++) {
+    tris.push(<polygon key={`a${i}`} points={`${pts[i][0]},${pts[i][1]} ${pts[i + 1][0]},${pts[i + 1][1]} ${pts[i][0]},${base}`} fill={c1} />);
+    tris.push(<polygon key={`b${i}`} points={`${pts[i + 1][0]},${pts[i + 1][1]} ${pts[i + 1][0]},${base} ${pts[i][0]},${base}`} fill={c2} />);
+  }
+  return <g>{tris}</g>;
+};
+
+/** Tepi sungai Irwell (Manchester, 1831): langit hangat, perbukitan, sungai, tanggul batu di kedua ujung jembatan */
+export const Riverside: React.FC<{frame: number}> = ({frame}) => {
+  const ripples: React.ReactNode[] = [];
+  for (let i = 0; i < 30; i++) {
+    const x = ((i * 173 + frame * (1 + (i % 3) * 0.6)) % 1900) - 300;
+    const y = 960 + ((i * 53) % 330);
+    ripples.push(<line key={i} x1={x} y1={y} x2={x + 50 + (i % 4) * 14} y2={y} stroke="rgba(255,255,255,0.35)" strokeWidth={3} strokeLinecap="round" />);
+  }
+  const blocks = (x0: number, x1: number) => {
+    const els: React.ReactNode[] = [];
+    for (let y = 1110; y < 1330; y += 36) {
+      els.push(<line key={`h${x0}${y}`} x1={x0} y1={y} x2={x1} y2={y} stroke="#6f7176" strokeWidth={3} opacity={0.7} />);
+      for (let x = x0 + ((y / 36) % 2) * 30; x < x1; x += 60) els.push(<line key={`v${x0}${y}${x}`} x1={x} y1={y} x2={x} y2={y + 36} stroke="#6f7176" strokeWidth={3} opacity={0.6} />);
+    }
+    return els;
+  };
+  return (
+    <g>
+      <defs>
+        <linearGradient id="rvSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#8fcdf5" />
+          <stop offset="1" stopColor="#ffe9c2" />
+        </linearGradient>
+        <linearGradient id="rvWater" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#6dc3e0" />
+          <stop offset="1" stopColor="#2f7ea8" />
+        </linearGradient>
+      </defs>
+      <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="url(#rvSky)" />
+      <circle cx={860} cy={520} r={190} fill="#fff4c9" opacity={0.3} />
+      <circle cx={860} cy={520} r={110} fill="#fff4c9" />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <g key={i} fill="#ffffff" opacity={0.85}>
+          <ellipse cx={((i * 520 + frame * 0.5) % 2600) - 500} cy={300 + (i % 3) * 110} rx={190} ry={44} />
+          <ellipse cx={((i * 520 + frame * 0.5) % 2600) - 560} cy={272 + (i % 3) * 110} rx={100} ry={42} />
+        </g>
+      ))}
+      <Hills c1="#9cc5a8" c2="#88b496" base={HORIZON} amp={150} seed={4} />
+      <Hills c1="#7fb08a" c2="#6c9d78" base={HORIZON + 30} amp={70} seed={11} />
+      {Array.from({length: 12}).map((_, i) => (
+        <g key={i}>
+          <rect x={250 + i * 52} y={860 - hash(i, 5) * 40} width={40} height={90} fill="#7b8aa0" />
+          {i % 3 === 0 && <rect x={262 + i * 52} y={820 - hash(i, 5) * 40} width={10} height={44} fill="#5e6b80" />}
+        </g>
+      ))}
+      <rect x={X0} y={940} width={XW} height={390} fill="url(#rvWater)" />
+      {ripples}
+      <rect x={X0} y={1090} width={220 - X0} height={240} fill="#8d8f93" />
+      <rect x={1100} y={1090} width={X0 + XW - 1100} height={240} fill="#8d8f93" />
+      {blocks(X0, 220)}
+      {blocks(1100, X0 + XW)}
+      <rect x={X0} y={1084} width={220 - X0} height={10} fill="#6aa84f" />
+      <rect x={1100} y={1084} width={X0 + XW - 1100} height={10} fill="#6aa84f" />
+    </g>
+  );
+};
+
+export const Foreground: React.FC = () => (
+  <g>
+    <rect x={X0} y={1330} width={XW} height={H + 600} fill="#6aa84f" />
+    <rect x={X0} y={1330} width={XW} height={92} fill="#b9a98c" />
+    <rect x={X0} y={1330} width={XW} height={8} fill="#8f8165" opacity={0.6} />
+    {Array.from({length: 60}).map((_, i) => (
+      <polygon key={i} points={`${-300 + i * 70},1560 ${-292 + i * 70},1530 ${-284 + i * 70},1560`} fill={i % 2 ? '#528a3a' : '#7bbf5e'} />
+    ))}
+  </g>
+);
+
+/** Taman bermain hangat untuk analogi ayunan */
+export const Park: React.FC<{frame: number}> = ({frame}) => (
+  <g>
+    <defs>
+      <linearGradient id="pkSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#bfe8ff" />
+        <stop offset="1" stopColor="#fff0c8" />
+      </linearGradient>
+    </defs>
+    <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="url(#pkSky)" />
+    <circle cx={880} cy={400} r={100} fill="#fff4c9" />
+    {[0, 1, 2].map((i) => (
+      <ellipse key={i} cx={((i * 600 + frame * 0.4) % 2200) - 300} cy={300 + i * 70} rx={170} ry={40} fill="#ffffff" opacity={0.9} />
+    ))}
+    <Hills c1="#a8d98f" c2="#92c97a" base={HORIZON} amp={140} seed={2} />
+    {[-150, 120, 960, 1250].map((x, i) => (
+      <g key={x} transform={`translate(${x} ${HORIZON + 10})`}>
+        <rect x={-14} y={-150} width={28} height={150} fill="#8a5a33" />
+        <circle cx={0} cy={-200} r={90} fill={i % 2 ? '#4fa04a' : '#5db255'} />
+        <circle cx={-50} cy={-160} r={60} fill="#4fa04a" />
+        <circle cx={55} cy={-165} r={62} fill="#5db255" />
+      </g>
+    ))}
+    <FloorGrid base="#7cc062" lines="#5ea348" />
+    {Array.from({length: 40}).map((_, i) => (
+      <circle key={i} cx={-200 + ((i * 97) % 1500)} cy={1380 + ((i * 53) % 400)} r={7} fill={['#ff7aa8', '#ffd23f', '#ffffff', '#b58cff'][i % 4]} />
+    ))}
+  </g>
+);
+
+/** Laboratorium: dinding ubin, rak berisi labu, tanda peringatan, lantai abu-abu */
+export const Lab: React.FC<{frame: number}> = ({frame}) => (
+  <g>
+    <rect x={X0} y={-900} width={XW} height={HORIZON + 904} fill="#cfe6e3" />
+    {Array.from({length: 40}).map((_, i) => (
+      <line key={`v${i}`} x1={-600 + i * 120} y1={-900} x2={-600 + i * 120} y2={HORIZON} stroke="#aac9c5" strokeWidth={3} />
+    ))}
+    {Array.from({length: 18}).map((_, j) => (
+      <line key={`h${j}`} x1={X0} y1={-800 + j * 120} x2={X0 + XW} y2={-800 + j * 120} stroke="#aac9c5" strokeWidth={3} />
+    ))}
+    {[80, 760, 1400].map((x, k) => (
+      <g key={x}>
+        <rect x={x} y={470} width={420} height={16} fill="#7a5a3a" stroke="#4a3520" strokeWidth={3} />
+        {[0, 1, 2, 3].map((i) => (
+          <g key={i}>
+            <rect x={x + 30 + i * 95} y={400 + (i % 2) * 10} width={44} height={70 - (i % 2) * 10} rx={8} fill={['#7fd0e8', '#ffd23f', '#9be3a0', '#e79bd0'][(i + k) % 4]} opacity={0.85} stroke="#4a6a72" strokeWidth={3} />
+            <rect x={x + 42 + i * 95} y={380 + (i % 2) * 10} width={20} height={24} fill="#d9eef2" stroke="#4a6a72" strokeWidth={3} />
+          </g>
+        ))}
+      </g>
+    ))}
+    <polygon points="580,230 660,230 620,170" fill="#ffd23f" stroke="#222" strokeWidth={6} />
+    <rect x={613} y={190} width={14} height={26} fill="#222" />
+    <circle cx={620} cy={224} r={6} fill="#222" />
+    <FloorGrid base="#c8ccd2" lines="#aeb4bc" />
+    <rect x={X0} y={HORIZON - 6} width={XW} height={12} fill="#8d939b" opacity={0.6} />
+  </g>
+);

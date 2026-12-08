@@ -1,0 +1,870 @@
+[
+  {
+    "text": "Jika",
+    "startMs": 0,
+    "endMs": 334,
+    "timestampMs": 167,
+    "confidence": 1.0
+  },
+  {
+    "text": " kamu",
+    "startMs": 334,
+    "endMs": 668,
+    "timestampMs": 501,
+    "confidence": 1.0
+  },
+  {
+    "text": " memukul",
+    "startMs": 668,
+    "endMs": 1169,
+    "timestampMs": 918,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 1169,
+    "endMs": 1503,
+    "timestampMs": 1336,
+    "confidence": 1.0
+  },
+  {
+    "text": " golf",
+    "startMs": 1503,
+    "endMs": 1670,
+    "timestampMs": 1586,
+    "confidence": 1.0
+  },
+  {
+    "text": " yang",
+    "startMs": 1670,
+    "endMs": 1837,
+    "timestampMs": 1753,
+    "confidence": 1.0
+  },
+  {
+    "text": " mulus",
+    "startMs": 1837,
+    "endMs": 2171,
+    "timestampMs": 2004,
+    "confidence": 1.0
+  },
+  {
+    "text": " sempurna",
+    "startMs": 2171,
+    "endMs": 2672,
+    "timestampMs": 2421,
+    "confidence": 1.0
+  },
+  {
+    "text": " tanpa",
+    "startMs": 2672,
+    "endMs": 3006,
+    "timestampMs": 2839,
+    "confidence": 1.0
+  },
+  {
+    "text": " cekungan,",
+    "startMs": 3006,
+    "endMs": 3657,
+    "timestampMs": 3331,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 3657,
+    "endMs": 3991,
+    "timestampMs": 3824,
+    "confidence": 1.0
+  },
+  {
+    "text": " itu",
+    "startMs": 3991,
+    "endMs": 4325,
+    "timestampMs": 4158,
+    "confidence": 1.0
+  },
+  {
+    "text": " hanya",
+    "startMs": 4325,
+    "endMs": 4659,
+    "timestampMs": 4492,
+    "confidence": 1.0
+  },
+  {
+    "text": " sanggup",
+    "startMs": 4659,
+    "endMs": 4993,
+    "timestampMs": 4826,
+    "confidence": 1.0
+  },
+  {
+    "text": " terbang",
+    "startMs": 4993,
+    "endMs": 5327,
+    "timestampMs": 5160,
+    "confidence": 1.0
+  },
+  {
+    "text": " setengah",
+    "startMs": 5327,
+    "endMs": 5828,
+    "timestampMs": 5577,
+    "confidence": 1.0
+  },
+  {
+    "text": " jarak",
+    "startMs": 5828,
+    "endMs": 6162,
+    "timestampMs": 5995,
+    "confidence": 1.0
+  },
+  {
+    "text": " dari",
+    "startMs": 6162,
+    "endMs": 6496,
+    "timestampMs": 6329,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 6496,
+    "endMs": 6830,
+    "timestampMs": 6663,
+    "confidence": 1.0
+  },
+  {
+    "text": " golf",
+    "startMs": 6830,
+    "endMs": 6997,
+    "timestampMs": 6913,
+    "confidence": 1.0
+  },
+  {
+    "text": " biasa.",
+    "startMs": 6997,
+    "endMs": 7700,
+    "timestampMs": 7348,
+    "confidence": 1.0
+  },
+  {
+    "text": " Pada",
+    "startMs": 8460,
+    "endMs": 8770,
+    "timestampMs": 8615,
+    "confidence": 1.0
+  },
+  {
+    "text": " tahun",
+    "startMs": 8770,
+    "endMs": 9080,
+    "timestampMs": 8925,
+    "confidence": 1.0
+  },
+  {
+    "text": " 1848,",
+    "startMs": 9080,
+    "endMs": 11544,
+    "timestampMs": 10312,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 11544,
+    "endMs": 11854,
+    "timestampMs": 11699,
+    "confidence": 1.0
+  },
+  {
+    "text": " golf",
+    "startMs": 11854,
+    "endMs": 12009,
+    "timestampMs": 11931,
+    "confidence": 1.0
+  },
+  {
+    "text": " dibuat",
+    "startMs": 12009,
+    "endMs": 12474,
+    "timestampMs": 12241,
+    "confidence": 1.0
+  },
+  {
+    "text": " licin",
+    "startMs": 12474,
+    "endMs": 12784,
+    "timestampMs": 12629,
+    "confidence": 1.0
+  },
+  {
+    "text": " mengilap",
+    "startMs": 12784,
+    "endMs": 13249,
+    "timestampMs": 13016,
+    "confidence": 1.0
+  },
+  {
+    "text": " seperti",
+    "startMs": 13249,
+    "endMs": 13714,
+    "timestampMs": 13481,
+    "confidence": 1.0
+  },
+  {
+    "text": " kelereng",
+    "startMs": 13714,
+    "endMs": 14179,
+    "timestampMs": 13946,
+    "confidence": 1.0
+  },
+  {
+    "text": " agar",
+    "startMs": 14179,
+    "endMs": 14489,
+    "timestampMs": 14334,
+    "confidence": 1.0
+  },
+  {
+    "text": " tampak",
+    "startMs": 14489,
+    "endMs": 14799,
+    "timestampMs": 14644,
+    "confidence": 1.0
+  },
+  {
+    "text": " mewah",
+    "startMs": 14799,
+    "endMs": 15109,
+    "timestampMs": 14954,
+    "confidence": 1.0
+  },
+  {
+    "text": " dan",
+    "startMs": 15109,
+    "endMs": 15264,
+    "timestampMs": 15186,
+    "confidence": 1.0
+  },
+  {
+    "text": " membelah",
+    "startMs": 15264,
+    "endMs": 15729,
+    "timestampMs": 15496,
+    "confidence": 1.0
+  },
+  {
+    "text": " angin",
+    "startMs": 15729,
+    "endMs": 16039,
+    "timestampMs": 15884,
+    "confidence": 1.0
+  },
+  {
+    "text": " tanpa",
+    "startMs": 16039,
+    "endMs": 16349,
+    "timestampMs": 16194,
+    "confidence": 1.0
+  },
+  {
+    "text": " hambatan.",
+    "startMs": 16349,
+    "endMs": 17000,
+    "timestampMs": 16674,
+    "confidence": 1.0
+  },
+  {
+    "text": " Saat",
+    "startMs": 17680,
+    "endMs": 17990,
+    "timestampMs": 17835,
+    "confidence": 1.0
+  },
+  {
+    "text": " Bodi",
+    "startMs": 17990,
+    "endMs": 18300,
+    "timestampMs": 18145,
+    "confidence": 1.0
+  },
+  {
+    "text": " mengukir",
+    "startMs": 18300,
+    "endMs": 18765,
+    "timestampMs": 18532,
+    "confidence": 1.0
+  },
+  {
+    "text": " 336",
+    "startMs": 18765,
+    "endMs": 20313,
+    "timestampMs": 19539,
+    "confidence": 1.0
+  },
+  {
+    "text": " cekungan",
+    "startMs": 20313,
+    "endMs": 20778,
+    "timestampMs": 20545,
+    "confidence": 1.0
+  },
+  {
+    "text": " kecil",
+    "startMs": 20778,
+    "endMs": 21088,
+    "timestampMs": 20933,
+    "confidence": 1.0
+  },
+  {
+    "text": " di",
+    "startMs": 21088,
+    "endMs": 21243,
+    "timestampMs": 21165,
+    "confidence": 1.0
+  },
+  {
+    "text": " permukaan",
+    "startMs": 21243,
+    "endMs": 21862,
+    "timestampMs": 21552,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola,",
+    "startMs": 21862,
+    "endMs": 22311,
+    "timestampMs": 22086,
+    "confidence": 1.0
+  },
+  {
+    "text": " para",
+    "startMs": 22311,
+    "endMs": 22621,
+    "timestampMs": 22466,
+    "confidence": 1.0
+  },
+  {
+    "text": " pembuat",
+    "startMs": 22621,
+    "endMs": 23086,
+    "timestampMs": 22853,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 23086,
+    "endMs": 23396,
+    "timestampMs": 23241,
+    "confidence": 1.0
+  },
+  {
+    "text": " tertawa",
+    "startMs": 23396,
+    "endMs": 23861,
+    "timestampMs": 23628,
+    "confidence": 1.0
+  },
+  {
+    "text": " keras",
+    "startMs": 23861,
+    "endMs": 24171,
+    "timestampMs": 24016,
+    "confidence": 1.0
+  },
+  {
+    "text": " karena",
+    "startMs": 24171,
+    "endMs": 24636,
+    "timestampMs": 24403,
+    "confidence": 1.0
+  },
+  {
+    "text": " mengira",
+    "startMs": 24636,
+    "endMs": 25101,
+    "timestampMs": 24868,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 25101,
+    "endMs": 25411,
+    "timestampMs": 25256,
+    "confidence": 1.0
+  },
+  {
+    "text": " penyok",
+    "startMs": 25411,
+    "endMs": 25721,
+    "timestampMs": 25566,
+    "confidence": 1.0
+  },
+  {
+    "text": " itu",
+    "startMs": 25721,
+    "endMs": 26031,
+    "timestampMs": 25876,
+    "confidence": 1.0
+  },
+  {
+    "text": " hanya",
+    "startMs": 26031,
+    "endMs": 26341,
+    "timestampMs": 26186,
+    "confidence": 1.0
+  },
+  {
+    "text": " memperlambat",
+    "startMs": 26341,
+    "endMs": 26960,
+    "timestampMs": 26650,
+    "confidence": 1.0
+  },
+  {
+    "text": " laju",
+    "startMs": 26960,
+    "endMs": 27270,
+    "timestampMs": 27115,
+    "confidence": 1.0
+  },
+  {
+    "text": " angin.",
+    "startMs": 27270,
+    "endMs": 27760,
+    "timestampMs": 27515,
+    "confidence": 1.0
+  },
+  {
+    "text": " Namun",
+    "startMs": 28500,
+    "endMs": 28836,
+    "timestampMs": 28668,
+    "confidence": 1.0
+  },
+  {
+    "text": " masalahnya,",
+    "startMs": 28836,
+    "endMs": 29658,
+    "timestampMs": 29247,
+    "confidence": 1.0
+  },
+  {
+    "text": " udara",
+    "startMs": 29658,
+    "endMs": 30161,
+    "timestampMs": 29909,
+    "confidence": 1.0
+  },
+  {
+    "text": " yang",
+    "startMs": 30161,
+    "endMs": 30329,
+    "timestampMs": 30245,
+    "confidence": 1.0
+  },
+  {
+    "text": " mengalir",
+    "startMs": 30329,
+    "endMs": 30832,
+    "timestampMs": 30580,
+    "confidence": 1.0
+  },
+  {
+    "text": " di",
+    "startMs": 30832,
+    "endMs": 31000,
+    "timestampMs": 30916,
+    "confidence": 1.0
+  },
+  {
+    "text": " atas",
+    "startMs": 31000,
+    "endMs": 31336,
+    "timestampMs": 31168,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 31336,
+    "endMs": 31672,
+    "timestampMs": 31504,
+    "confidence": 1.0
+  },
+  {
+    "text": " mulus",
+    "startMs": 31672,
+    "endMs": 32008,
+    "timestampMs": 31840,
+    "confidence": 1.0
+  },
+  {
+    "text": " justru",
+    "startMs": 32008,
+    "endMs": 32344,
+    "timestampMs": 32176,
+    "confidence": 1.0
+  },
+  {
+    "text": " terlepas",
+    "startMs": 32344,
+    "endMs": 32847,
+    "timestampMs": 32595,
+    "confidence": 1.0
+  },
+  {
+    "text": " terlalu",
+    "startMs": 32847,
+    "endMs": 33350,
+    "timestampMs": 33098,
+    "confidence": 1.0
+  },
+  {
+    "text": " cepat",
+    "startMs": 33350,
+    "endMs": 33686,
+    "timestampMs": 33518,
+    "confidence": 1.0
+  },
+  {
+    "text": " dan",
+    "startMs": 33686,
+    "endMs": 33854,
+    "timestampMs": 33770,
+    "confidence": 1.0
+  },
+  {
+    "text": " meninggalkan",
+    "startMs": 33854,
+    "endMs": 34525,
+    "timestampMs": 34189,
+    "confidence": 1.0
+  },
+  {
+    "text": " ruang",
+    "startMs": 34525,
+    "endMs": 34861,
+    "timestampMs": 34693,
+    "confidence": 1.0
+  },
+  {
+    "text": " hisap",
+    "startMs": 34861,
+    "endMs": 35197,
+    "timestampMs": 35029,
+    "confidence": 1.0
+  },
+  {
+    "text": " raksasa",
+    "startMs": 35197,
+    "endMs": 35700,
+    "timestampMs": 35448,
+    "confidence": 1.0
+  },
+  {
+    "text": " di",
+    "startMs": 35700,
+    "endMs": 35868,
+    "timestampMs": 35784,
+    "confidence": 1.0
+  },
+  {
+    "text": " belakangnya.",
+    "startMs": 35868,
+    "endMs": 36740,
+    "timestampMs": 36304,
+    "confidence": 1.0
+  },
+  {
+    "text": " Bayangkan",
+    "startMs": 37500,
+    "endMs": 37903,
+    "timestampMs": 37701,
+    "confidence": 1.0
+  },
+  {
+    "text": " perahu",
+    "startMs": 37903,
+    "endMs": 38306,
+    "timestampMs": 38104,
+    "confidence": 1.0
+  },
+  {
+    "text": " yang",
+    "startMs": 38306,
+    "endMs": 38440,
+    "timestampMs": 38373,
+    "confidence": 1.0
+  },
+  {
+    "text": " menyeret",
+    "startMs": 38440,
+    "endMs": 38843,
+    "timestampMs": 38641,
+    "confidence": 1.0
+  },
+  {
+    "text": " pusaran",
+    "startMs": 38843,
+    "endMs": 39246,
+    "timestampMs": 39044,
+    "confidence": 1.0
+  },
+  {
+    "text": " air",
+    "startMs": 39246,
+    "endMs": 39515,
+    "timestampMs": 39380,
+    "confidence": 1.0
+  },
+  {
+    "text": " lebar",
+    "startMs": 39515,
+    "endMs": 39784,
+    "timestampMs": 39649,
+    "confidence": 1.0
+  },
+  {
+    "text": " di",
+    "startMs": 39784,
+    "endMs": 39918,
+    "timestampMs": 39851,
+    "confidence": 1.0
+  },
+  {
+    "text": " belakangnya.",
+    "startMs": 39918,
+    "endMs": 40620,
+    "timestampMs": 40269,
+    "confidence": 1.0
+  },
+  {
+    "text": " Tarikan",
+    "startMs": 41140,
+    "endMs": 41533,
+    "timestampMs": 41336,
+    "confidence": 1.0
+  },
+  {
+    "text": " itulah",
+    "startMs": 41533,
+    "endMs": 41926,
+    "timestampMs": 41729,
+    "confidence": 1.0
+  },
+  {
+    "text": " yang",
+    "startMs": 41926,
+    "endMs": 42057,
+    "timestampMs": 41991,
+    "confidence": 1.0
+  },
+  {
+    "text": " menahan",
+    "startMs": 42057,
+    "endMs": 42450,
+    "timestampMs": 42253,
+    "confidence": 1.0
+  },
+  {
+    "text": " kecepatannya.",
+    "startMs": 42450,
+    "endMs": 43260,
+    "timestampMs": 42855,
+    "confidence": 1.0
+  },
+  {
+    "text": " Cekungan",
+    "startMs": 44100,
+    "endMs": 44534,
+    "timestampMs": 44317,
+    "confidence": 1.0
+  },
+  {
+    "text": " kecil",
+    "startMs": 44534,
+    "endMs": 44824,
+    "timestampMs": 44679,
+    "confidence": 1.0
+  },
+  {
+    "text": " memangkas",
+    "startMs": 44824,
+    "endMs": 45258,
+    "timestampMs": 45041,
+    "confidence": 1.0
+  },
+  {
+    "text": " hambatan",
+    "startMs": 45258,
+    "endMs": 45692,
+    "timestampMs": 45475,
+    "confidence": 1.0
+  },
+  {
+    "text": " udara",
+    "startMs": 45692,
+    "endMs": 46126,
+    "timestampMs": 45909,
+    "confidence": 1.0
+  },
+  {
+    "text": " hingga",
+    "startMs": 46126,
+    "endMs": 46416,
+    "timestampMs": 46271,
+    "confidence": 1.0
+  },
+  {
+    "text": " 50",
+    "startMs": 46416,
+    "endMs": 46995,
+    "timestampMs": 46705,
+    "confidence": 1.0
+  },
+  {
+    "text": " persen.",
+    "startMs": 46995,
+    "endMs": 47460,
+    "timestampMs": 47227,
+    "confidence": 1.0
+  },
+  {
+    "text": " Dalam",
+    "startMs": 48140,
+    "endMs": 48477,
+    "timestampMs": 48308,
+    "confidence": 1.0
+  },
+  {
+    "text": " uji",
+    "startMs": 48477,
+    "endMs": 48814,
+    "timestampMs": 48645,
+    "confidence": 1.0
+  },
+  {
+    "text": " pukul,",
+    "startMs": 48814,
+    "endMs": 49303,
+    "timestampMs": 49058,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 49303,
+    "endMs": 49640,
+    "timestampMs": 49471,
+    "confidence": 1.0
+  },
+  {
+    "text": " mulus",
+    "startMs": 49640,
+    "endMs": 49977,
+    "timestampMs": 49808,
+    "confidence": 1.0
+  },
+  {
+    "text": " langsung",
+    "startMs": 49977,
+    "endMs": 50314,
+    "timestampMs": 50145,
+    "confidence": 1.0
+  },
+  {
+    "text": " jatuh",
+    "startMs": 50314,
+    "endMs": 50651,
+    "timestampMs": 50482,
+    "confidence": 1.0
+  },
+  {
+    "text": " di",
+    "startMs": 50651,
+    "endMs": 50820,
+    "timestampMs": 50735,
+    "confidence": 1.0
+  },
+  {
+    "text": " tengah",
+    "startMs": 50820,
+    "endMs": 51157,
+    "timestampMs": 50988,
+    "confidence": 1.0
+  },
+  {
+    "text": " lapangan,",
+    "startMs": 51157,
+    "endMs": 51815,
+    "timestampMs": 51486,
+    "confidence": 1.0
+  },
+  {
+    "text": " sedangkan",
+    "startMs": 51815,
+    "endMs": 52321,
+    "timestampMs": 52068,
+    "confidence": 1.0
+  },
+  {
+    "text": " bola",
+    "startMs": 52321,
+    "endMs": 52658,
+    "timestampMs": 52489,
+    "confidence": 1.0
+  },
+  {
+    "text": " bercekungan",
+    "startMs": 52658,
+    "endMs": 53333,
+    "timestampMs": 52995,
+    "confidence": 1.0
+  },
+  {
+    "text": " milik",
+    "startMs": 53333,
+    "endMs": 53670,
+    "timestampMs": 53501,
+    "confidence": 1.0
+  },
+  {
+    "text": " Bodi",
+    "startMs": 53670,
+    "endMs": 54007,
+    "timestampMs": 53838,
+    "confidence": 1.0
+  },
+  {
+    "text": " terbang",
+    "startMs": 54007,
+    "endMs": 54344,
+    "timestampMs": 54175,
+    "confidence": 1.0
+  },
+  {
+    "text": " dua",
+    "startMs": 54344,
+    "endMs": 54681,
+    "timestampMs": 54512,
+    "confidence": 1.0
+  },
+  {
+    "text": " kali",
+    "startMs": 54681,
+    "endMs": 55018,
+    "timestampMs": 54849,
+    "confidence": 1.0
+  },
+  {
+    "text": " lebih",
+    "startMs": 55018,
+    "endMs": 55355,
+    "timestampMs": 55186,
+    "confidence": 1.0
+  },
+  {
+    "text": " jauh.",
+    "startMs": 55355,
+    "endMs": 55900,
+    "timestampMs": 55627,
+    "confidence": 1.0
+  }
+]

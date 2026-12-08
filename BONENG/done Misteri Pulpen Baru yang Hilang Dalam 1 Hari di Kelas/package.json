@@ -1,0 +1,23 @@
+{
+  "name": "boneng-pulpen-hilang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BONENG-06 — Misteri Baterai HP 1% (YouTube Shorts 9:16, Remotion)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts BonengPulpenHilang out/boneng-pulpen-hilang.mp4",
+    "render": "remotion render src/index.ts BonengPulpenHilang out/boneng-pulpen-hilang.mp4",
+    "still": "remotion still src/index.ts BonengPulpenHilang out/cover.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

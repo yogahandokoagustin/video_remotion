@@ -1,0 +1,23 @@
+{
+  "name": "info02-toy-story-2-hampir-terhapus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INFO-02: Toy Story 2 Hampir Terhapus (1998) — video 9:16, gaya A8 Ricks Clips 2.5D, tokoh Bodi",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts Info02ToyStory2 out/info02-toy-story-2.mp4",
+    "render": "remotion render src/index.ts Info02ToyStory2 out/info02-toy-story-2.mp4",
+    "still": "remotion still src/index.ts Info02ToyStory2 out/frame.png --frame=60",
+    "sfx": "python3 scripts/make_sfx.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

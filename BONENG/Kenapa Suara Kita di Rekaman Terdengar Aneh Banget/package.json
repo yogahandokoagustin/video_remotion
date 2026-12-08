@@ -1,0 +1,24 @@
+{
+  "name": "boneng-suara-rekaman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BONENG-18 — Suara di Rekaman Terdengar Aneh (YouTube Shorts 9:16, Remotion)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts BonengSuaraRekaman out/boneng-suara-rekaman.mp4",
+    "render": "remotion render src/index.ts BonengSuaraRekaman out/boneng-suara-rekaman.mp4",
+    "still": "remotion still src/index.ts BonengSuaraRekaman out/cover.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@remotion/install-whisper-cpp": "^4.0.242",
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

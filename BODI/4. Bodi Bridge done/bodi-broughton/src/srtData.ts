@@ -1,0 +1,25 @@
+export type Cue = {s: number; e: number; t: string};
+// Waktu disejajarkan dengan jeda bicara sebenarnya di narasi_8ef197.mp3 (detik)
+export const CUES: Cue[] = [
+  {s: 0.0, e: 2.87, t: "Pada 12 April 1831,"},
+  {s: 3.1, e: 6.34, t: "langkah kaki 74 tentara yang terlalu kompak"},
+  {s: 6.34, e: 9.58, t: "meruntuhkan jembatan gantung besi di Inggris."},
+  {s: 10.2, e: 12.04, t: "Padahal, beberapa hari sebelumnya,"},
+  {s: 12.44, e: 16.15, t: "jembatan Broughton sanggup menahan beban kereta kuda"},
+  {s: 16.34, e: 17.59, t: "dan meriam berat tanpa masalah sedikit pun."},
+  {s: 18.03, e: 21.54, t: "Saat Bodi berteriak agar mereka mengacak langkah kaki,"},
+  {s: 21.91, e: 23.92, t: "sang komandan justru tersenyum bangga"},
+  {s: 23.92, e: 26.91, t: "dan menyuruh pasukannya mengentakkan sepatu lebih keras."},
+  {s: 27.5, e: 30.13, t: "Namun masalahnya, setiap jembatan gantung"},
+  {s: 30.13, e: 33.04, t: "memiliki frekuensi getaran alami yang tersembunyi"},
+  {s: 33.04, e: 34.4, t: "di dalam rantai besinya."},
+  {s: 34.76, e: 36.61, t: "Ini sama seperti mendorong ayunan di taman."},
+  {s: 37.13, e: 38.82, t: "Kamu tidak butuh tenaga raksasa,"},
+  {s: 39.29, e: 41.35, t: "cukup dorongan kecil yang diulang"},
+  {s: 41.35, e: 43.1, t: "tepat pada irama yang sama,"},
+  {s: 43.29, e: 44.74, t: "hingga ayunannya berlipat ganda."},
+  {s: 45.4, e: 47.37, t: "Baut penahan utama langsung patah"},
+  {s: 47.37, e: 49.63, t: "dengan suara seperti tembakan senapan."},
+  {s: 49.89, e: 51.32, t: "Ujung jembatan ambruk ke sungai,"},
+  {s: 51.65, e: 55.56, t: "dan militer Inggris mewajibkan perintah \"break step\" selamanya."},
+];

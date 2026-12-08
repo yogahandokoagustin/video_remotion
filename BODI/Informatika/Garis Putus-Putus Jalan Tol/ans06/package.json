@@ -1,0 +1,25 @@
+{
+  "name": "ans06-garis-jalan-tol-3-meter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ANS-06: Garis Jalan Tol 3 Meter — video 9:16, gaya A8 Ricks Clips 2.5D, tokoh Bodi",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts Ans06GarisTol out/ans06-garis-tol.mp4",
+    "render": "remotion render src/index.ts Ans06GarisTol out/ans06-garis-tol.mp4",
+    "still": "remotion still src/index.ts Ans06GarisTol out/frame.png --frame=60",
+    "sfx": "python3 scripts/make_sfx.py"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@remotion/install-whisper-cpp": "^4.0.242",
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

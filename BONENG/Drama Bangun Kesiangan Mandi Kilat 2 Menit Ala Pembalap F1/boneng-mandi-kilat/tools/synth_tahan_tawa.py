@@ -1,0 +1,27 @@
+import numpy as np
+src=open('synth.py').read().split('# ── efek ──')[0]
+exec(src)
+d=0.9; t=T(d); save('silence_drop', mix(sweep(75,28,0.55)*ad(0.55,0.003,5)*1.0, lp(noise(0.25),400)*ad(0.25,0.002,10)*0.5),0.8)
+d=0.9; t=T(d); save('breath_hold', hp(lp(noise(d),4500),700)*np.where(t<0.62,(t/0.62)**1.6,0)*np.minimum(1,(0.62-t)*60+1),0.55)
+d=0.45; t=T(d); f=3300+500*np.sin(2*np.pi*14*t)+900*t/d; save('chalk_squeak', (np.sin(2*np.pi*np.cumsum(f)/sr)*0.5+bp(noise(d),2500,5200)*0.7)*np.sin(np.pi*t/d)**0.7,0.55)
+y=np.zeros(int(sr*1.6))
+for i,f0 in enumerate((392,440,523.3,587.3,659.3,784,880,1046.5,1174.7,1318.5)): y=y+at((sine(f0,0.9)+0.3*sine(2*f0,0.9))*ad(0.9,0.002,5),i*0.075,len(y))
+save('harp_glissando', y,0.7)
+y=np.zeros(int(sr*1.0))
+for tt in (0.0,0.28):
+    b=mix(bp(noise(0.2),600,1500)*ad(0.2,0.01,8), sweep(420,300,0.2)*ad(0.2,0.01,8)*0.7)
+    y=y+at(b,tt,len(y))
+save('suppressed_giggle', y,0.6)
+d=0.8; t=T(d); save('shaking_rattle', (hp(noise(d),1200)*0.6+sine(220,d)*0.3)*(0.5+0.5*np.sign(np.sin(2*np.pi*26*t)))*np.minimum(1,np.minimum(t*20,(d-t)*8)),0.55)
+d=0.3; t=T(d); save('muffled_snort', (lp(noise(d),900)*0.8+sweep(210,120,d)*0.5)*np.sin(np.pi*t/d)**0.6,0.7)
+d=0.7; t=T(d); n=(rng.random(len(t))>0.9)*rng.standard_normal(len(t)); save('lace_rustle', hp(lp(noise(d)*0.25+n*3,9000),2500)*np.minimum(1,np.minimum(t*25,(d-t)*8))*(0.5+0.5*np.abs(np.sin(2*np.pi*11*t))),0.5)
+save('sweat_drop', mix(sweep(1500,650,0.12)*ad(0.12,0.001,10), at(sweep(500,260,0.15)*ad(0.15,0.002,12)*0.5,0.12,int(sr*0.3))),0.7)
+d=1.0; t=T(d); f=np.maximum(30,380*np.exp(-5*t)); save('comic_boom', mix(sweep(95,26,0.9)*ad(0.9,0.002,3.4), lp(noise(0.5),700)*ad(0.5,0.001,7)*0.8, np.sin(2*np.pi*np.cumsum(260+420*np.exp(-4*t)*np.abs(np.sin(2*np.pi*8*t)))/sr)*np.exp(-3*t)*0.4),0.95)
+y=np.zeros(int(sr*1.5))
+for i,tt in enumerate((0.0,0.17,0.34,0.5,0.66,0.84,1.0)):
+    f0=380+60*np.sin(i*1.3)+20*i; g=np.sin(2*np.pi*np.cumsum(f0+90*np.exp(-9*T(0.15)))/sr)*ad(0.15,0.008,6); g=g+0.4*np.sin(4*np.pi*np.cumsum(f0+90*np.exp(-9*T(0.15)))/sr)*ad(0.15,0.008,7)
+    y=y+at(lp(g,2800),tt,len(y))*(1-0.08*i)
+save('laugh_burst', y,0.75)
+save('wink_ting', mix(bell(2637,0.7,5,(1,2.0,3.0)), at(bell(3520,0.5,6),0.07,int(sr*0.7))*0.6),0.8)
+d=0.9; t=T(d); save('loop_whoosh', hp(lp(noise(d),4000),300)*(t/d)**1.6*np.minimum(1,(d-t)*10)+0.2*sweep(300,1500,d)*(t/d),0.65)
+print(sorted(os.listdir('sfx')))

@@ -1,0 +1,6 @@
+{
+  "dev": "remotion studio src/index.ts",
+  "build": "remotion render src/index.ts COMPOSITION_ID out/NAMA-VIDEO.mp4",
+  "render": "remotion render src/index.ts COMPOSITION_ID out/NAMA-VIDEO.mp4",
+  "still": "remotion still src/index.ts COMPOSITION_ID out/frame.png --frame=60"
+}

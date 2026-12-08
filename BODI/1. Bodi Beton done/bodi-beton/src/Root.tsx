@@ -1,0 +1,9 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {Main} from './Main';
+import {W, H, FPS} from './utils';
+import {TOTAL_FRAMES} from './config';
+
+export const RemotionRoot: React.FC = () => (
+  <Composition id="BodiBetonRomawi" component={Main} durationInFrames={TOTAL_FRAMES} fps={FPS} width={W} height={H} />
+);
